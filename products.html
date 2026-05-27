@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products — Raina Lifesciences</title>
+<meta name="description" content="CDSCO-compliant rapid diagnostic test kits — pregnancy, HIV, dengue, typhoid, hepatitis and more. Marketed and distributed by Raina Lifesciences.">
+<meta name="theme-color" content="#060d1f">
+<style>
+  /* critical: prevent dark FOUC during page navigation */
+  html { background: #ffffff; }
+  body { margin: 0; background: #ffffff; }
+  .intro { display: none; }
+</style>
+<link rel="stylesheet" href="assets/styles.css">
+
+  <!-- PostHog Analytics -->
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+" (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId setPersonPropertiesForFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('POSTHOG_KEY_REPLACE_ME', {
+      api_host: 'https://us.i.posthog.com',
+      person_profiles: 'identified_only',
+    });
+  </script>
+
+  <!-- Sentry Error Tracking -->
+  <script
+    src="https://js.sentry-cdn.com/SENTRY_KEY_REPLACE_ME.min.js"
+    crossorigin="anonymous">
+  </script>
+  <script>
+    if (window.Sentry) {
+      Sentry.onLoad(function() {
+        Sentry.init({
+          environment: window.location.hostname === 'localhost' ? 'development' : 'production',
+          tracesSampleRate: 0.1,
+        });
+      });
+    }
+  </script>
+</head>
+<body class="intro-done">
+
+<!-- NAV -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="Raina Lifesciences">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/raina-mark.png" alt="">
+      </span>
+      <span class="brand-name">
+        <strong>Raina</strong>
+        <small>Lifesciences</small>
+      </span>
+    </a>
+        <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="contact.html">Request a Quote <span class="arrow">→</span></a>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb reveal">
+      <a href="index.html">Home</a> <span>·</span> <span>Products</span>
+    </div>
+    <h1 class="reveal delay-1">Our full <em>diagnostic</em><br>catalogue.</h1>
+    <p class="lede reveal delay-2">
+      Ten CDSCO-compliant rapid test kits, organised by clinical category.
+      Every kit marketed and distributed by Raina Lifesciences —
+      CDSCO-compliant, built for precision. Pricing is contract-based;
+      request a quote on any item.
+    </p>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<section class="bg-surface">
+  <div class="container">
+    <div class="filter-bar">
+      <div class="filter-chips">
+        <button class="chip active" data-chip="all">All Tests</button>
+        <button class="chip" data-chip="reproductive">Reproductive</button>
+        <button class="chip" data-chip="infectious">Infectious Disease</button>
+        <button class="chip" data-chip="tropical">Tropical Fevers</button>
+        <button class="chip" data-chip="hepatitis">Hepatitis Panel</button>
+      </div>
+      <div class="filter-count mono">Showing <em data-prod-count>10</em> / 10</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT GRID -->
+<section style="padding: 80px 0 60px;">
+  <div class="container">
+    <div class="prod-grid" id="prod-grid"></div>
+  </div>
+</section>
+
+<!-- COMING SOON / UPCOMING CATEGORIES -->
+<section class="bg-surface" style="padding: 100px 0;">
+  <div class="container">
+    <div class="sec-head">
+      <div class="reveal">
+        <span class="eyebrow">Roadmap</span>
+        <h2>Expanding the <em>catalogue.</em></h2>
+      </div>
+      <p class="reveal delay-1">
+        Four new diagnostic categories under active evaluation with our regulatory partners. Each will arrive CDSCO-compliant and stocked at scale. Express interest to receive launch notifications.
+      </p>
+    </div>
+
+    <div class="upcoming-grid">
+
+      <article class="upcoming-card reveal">
+        <div class="upcoming-meta">
+          <span class="upcoming-stage">Coming Q3 2026</span>
+          <span class="upcoming-num mono">01 / 04</span>
+        </div>
+        <h3>Cardiac Marker Panel</h3>
+        <p>Three-marker rapid screen — Troponin I, CK-MB, Myoglobin — for emergency cardiac triage and chest-pain assessment.</p>
+        <div class="upcoming-tags">
+          <span>Troponin I</span><span>CK-MB</span><span>Myoglobin</span>
+        </div>
+        <a href="contact.html" class="upcoming-link">Express interest <span class="arrow">→</span></a>
+      </article>
+
+      <article class="upcoming-card reveal delay-1">
+        <div class="upcoming-meta">
+          <span class="upcoming-stage">Coming Q4 2026</span>
+          <span class="upcoming-num mono">02 / 04</span>
+        </div>
+        <h3>Tuberculosis IgM / IgG</h3>
+        <p>Serological rapid test for Mycobacterium tuberculosis antibodies — community screening and post-treatment monitoring.</p>
+        <div class="upcoming-tags">
+          <span>IgM</span><span>IgG</span><span>15-minute read</span>
+        </div>
+        <a href="contact.html" class="upcoming-link">Express interest <span class="arrow">→</span></a>
+      </article>
+
+      <article class="upcoming-card reveal delay-2">
+        <div class="upcoming-meta">
+          <span class="upcoming-stage">Coming Q1 2027</span>
+          <span class="upcoming-num mono">03 / 04</span>
+        </div>
+        <h3>COVID-19 Multi-Variant Antigen</h3>
+        <p>Next-generation antigen detection across emerging variants — refreshed quarterly against circulating lineages, validated against PCR gold-standard.</p>
+        <div class="upcoming-tags">
+          <span>Nasopharyngeal</span><span>Quarterly refresh</span>
+        </div>
+        <a href="contact.html" class="upcoming-link">Express interest <span class="arrow">→</span></a>
+      </article>
+
+      <article class="upcoming-card reveal delay-3">
+        <div class="upcoming-meta">
+          <span class="upcoming-stage">Coming 2027</span>
+          <span class="upcoming-num mono">04 / 04</span>
+        </div>
+        <h3>Tropical Fever Combo Panel</h3>
+        <p>Single-cassette differential diagnosis for dengue, chikungunya, leptospirosis and scrub typhus — designed for monsoon-season triage in district hospitals.</p>
+        <div class="upcoming-tags">
+          <span>4-in-1 panel</span><span>Single sample</span>
+        </div>
+        <a href="contact.html" class="upcoming-link">Express interest <span class="arrow">→</span></a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="container cta-inner">
+    <div class="reveal">
+      <span class="eyebrow">Bulk Procurement</span>
+      <h2>Need a contract <em>rate?</em></h2>
+    </div>
+    <div class="cta-side reveal delay-1">
+      <p>Hospital chains, lab networks, and district distributors — we issue annual rate contracts with quarterly review on every kit we distribute. Send your tender or expected monthly volume and we'll respond within one business day.</p>iness day.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a class="btn btn-primary" href="contact.html">Request a Quote <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="mailto:info@rainalifesciences.com">Email Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:24px; display:inline-flex;" aria-label="Raina Lifesciences">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/raina-mark.png" alt="">
+          </span>
+          <span class="brand-name">
+            <strong>Raina</strong>
+            <small>Lifesciences</small>
+          </span>
+        </a>
+        <p class="footer-tag">Precision.<br>Trusted.<br><em>Pan-India.</em></p>
+        <p class="footer-blurb">CDSCO-compliant rapid diagnostic test kits — marketed and distributed with discipline across India.</p>
+      </div>
+      <div>
+        <h5>Site</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Categories</h5>
+        <ul>
+          <li><a href="products.html">Reproductive Health</a></li>
+          <li><a href="products.html">Infectious Disease</a></li>
+          <li><a href="products.html">Tropical Fevers</a></li>
+          <li><a href="products.html">Hepatitis Panel</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:info@rainalifesciences.com">info@rainalifesciences.com</a></li>
+          <li><a href="tel:+919845565277">+91 984 556 5277</a></li>
+          <li style="color:var(--ink-mute);">Shop 17, LGF, Roshan Complex<br>Sector 66, Noida UP-201301</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disclaimer">All products are marketed and distributed under applicable regulatory guidelines. Information on this website is for trade and professional reference only — not medical advice. Products are intended for qualified healthcare professionals and licensed distributors. Raina Lifesciences is not liable for misuse or self-diagnosis.</p>
+      <div class="footer-bottom-row">
+        <div>© 2026 Raina Lifesciences. All rights reserved.</div>
+        <div>CDSCO · ISO 13485 · GST 09AZQPR2761J2ZL</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script id="products-data" type="application/json">
+[
+  {"name":"Pregnancy Kit (HCG)",      "cat":"reproductive","catLabel":"Reproductive","sku":"RX-101","desc":"Rapid and accurate pregnancy detection kit designed for convenient home and professional diagnostic use."},
+  {"name":"HIV Rapid Test",           "cat":"infectious",  "catLabel":"Infectious",  "sku":"RX-102","desc":"Reliable rapid screening test designed for preliminary HIV detection with fast and easy interpretation."},
+  {"name":"Typhoid Rapid Test",       "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-103","desc":"Diagnostic screening kit for quick identification of typhoid infection for clinical and healthcare applications."},
+  {"name":"Dengue IgM / IgG Test",    "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-104","desc":"Rapid diagnostic kit for detection of Dengue antibodies, supporting early screening and monitoring."},
+  {"name":"Chikungunya IgM / IgG",    "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-105","desc":"Fast and reliable antibody detection kit for Chikungunya infection screening."},
+  {"name":"Leptospirosis Test",       "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-106","desc":"Rapid healthcare screening solution designed for detection of leptospirosis infection markers."},
+  {"name":"Scrub Typhus Test",        "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-107","desc":"Diagnostic rapid test kit for screening and identification of scrub typhus infections."},
+  {"name":"H. Pylori Test",           "cat":"infectious",  "catLabel":"Infectious",  "sku":"RX-108","desc":"Rapid detection kit designed to support screening for Helicobacter pylori infection."},
+  {"name":"HAV IgM / IgG Test",       "cat":"hepatitis",   "catLabel":"Hepatitis",   "sku":"RX-109","desc":"Diagnostic screening kit for Hepatitis A Virus antibody detection."},
+  {"name":"HEV IgM / IgG Test",       "cat":"hepatitis",   "catLabel":"Hepatitis",   "sku":"RX-110","desc":"Rapid diagnostic solution for Hepatitis E Virus antibody screening and detection."}
+]
+</script>
+
+<script src="assets/products.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

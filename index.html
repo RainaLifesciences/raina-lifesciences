@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function(){
+  if(sessionStorage.getItem('internalNav')){
+    document.documentElement.dataset.skipIntro='1';
+  }
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raina Lifesciences — Precision Diagnostics. Pan-India.</title>
+<meta name="description" content="Raina Lifesciences markets and distributes CDSCO-compliant rapid diagnostic test kits across India. Pregnancy, HIV, dengue, typhoid, hepatitis, and more.">
+<meta name="theme-color" content="#ffffff">
+<style>
+  /* critical: prevent dark FOUC during page navigation */
+  html { background: #ffffff; }
+  body { margin: 0; background: #ffffff; }
+  .intro { display: none; }
+</style>
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <!-- PostHog Analytics -->
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+" (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId setPersonPropertiesForFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('POSTHOG_KEY_REPLACE_ME', {
+      api_host: 'https://us.i.posthog.com',
+      person_profiles: 'identified_only',
+    });
+  </script>
+
+  <!-- Sentry Error Tracking -->
+  <script
+    src="https://js.sentry-cdn.com/SENTRY_KEY_REPLACE_ME.min.js"
+    crossorigin="anonymous">
+  </script>
+  <script>
+    if (window.Sentry) {
+      Sentry.onLoad(function() {
+        Sentry.init({
+          environment: window.location.hostname === 'localhost' ? 'development' : 'production',
+          tracesSampleRate: 0.1,
+        });
+      });
+    }
+  </script>
+</head>
+<body>
+
+<!-- =========================================================
+     VIDEO INTRO  (full-screen, transitions to site on end)
+     ========================================================= -->
+<div class="intro" aria-hidden="true">
+  <video class="intro-video"
+         src="assets/intro.mp4"
+         autoplay
+         muted
+         playsinline
+         preload="auto"
+         disablepictureinpicture
+         disableremoteplayback></video>
+  <button class="intro-skip">Skip intro →</button>
+</div>
+
+<!-- =========================================================
+     NAV
+     ========================================================= -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="Raina Lifesciences">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/raina-mark.png" alt="">
+      </span>
+      <span class="brand-name">
+        <strong>Raina</strong>
+        <small>Lifesciences</small>
+      </span>
+    </a>
+        <button class="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="contact.html">
+      Request a Quote <span class="arrow">→</span>
+    </a>
+  </div>
+</header>
+
+<!-- =========================================================
+     HERO  (left: text · right: procurement journey animation)
+     ========================================================= -->
+<section class="hero">
+  <div class="hero-left">
+      <span class="tag-pill"><span class="dot"></span>CDSCO-Compliant · Marketed & Distributed Pan-India</span>
+
+      <h1>
+        <span class="line"><span>Precision</span></span>
+        <span class="line"><span>diagnostics.</span></span>
+        <span class="line"><span><em>Engineered to trust.</em></span></span>
+      </h1>
+
+      <p class="hero-sub">
+        Raina Lifesciences markets and distributes CDSCO-compliant rapid
+        diagnostic test kits across India — supplying hospitals, pathology
+        labs, and clinics through a disciplined pan-India network.
+      </p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="products.html">View Product Range <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="contact.html">Contact Us <span class="arrow">→</span></a>
+      </div>
+
+      <div class="hero-meta">
+        <div>
+          <div class="lab mono">Headquarters</div>
+          <div class="val">Noida, Uttar Pradesh</div>
+        </div>
+        <div>
+          <div class="lab mono">Compliance</div>
+          <div class="val">CDSCO · ISO 13485</div>
+        </div>
+      </div>
+    </div>
+
+  <div class="hero-right">
+    <div class="journey" data-scene="1" aria-label="Raina procurement journey">
+
+      <div class="j-video">
+        <video autoplay muted loop playsinline>
+          <source src="assets/kit-assembly.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="j-indicator">
+        <button data-step="1" class="active"><span class="j-num">01</span><span class="j-lbl">Order</span></button>
+        <button data-step="2"><span class="j-num">02</span><span class="j-lbl">Compliance</span></button>
+        <button data-step="3"><span class="j-num">03</span><span class="j-lbl">Dispatch</span></button>
+        <button data-step="4"><span class="j-num">04</span><span class="j-lbl">Delivery</span></button>
+      </div>
+
+      <div class="j-stage">
+
+        <!-- SCENE 1: ORDER -->
+        <div class="j-scene playing" data-scene="1">
+          <div class="j-card">
+            <header class="j-card-head">
+              <span class="j-card-eyebrow">Procurement Request</span>
+              <span class="j-card-id mono">PR · RX-24109</span>
+            </header>
+            <ul class="j-order-list">
+              <li class="j-order-row">
+                <span class="j-order-check"></span>
+                <span class="j-order-name">Pregnancy HCG <em>· RX-101</em></span>
+                <span class="j-order-qty mono">500</span>
+              </li>
+              <li class="j-order-row">
+                <span class="j-order-check"></span>
+                <span class="j-order-name">Dengue IgM / IgG <em>· RX-104</em></span>
+                <span class="j-order-qty mono">1,000</span>
+              </li>
+              <li class="j-order-row">
+                <span class="j-order-check"></span>
+                <span class="j-order-name">HIV Rapid <em>· RX-102</em></span>
+                <span class="j-order-qty mono">800</span>
+              </li>
+              <li class="j-order-row">
+                <span class="j-order-check"></span>
+                <span class="j-order-name">Typhoid Rapid <em>· RX-103</em></span>
+                <span class="j-order-qty mono">600</span>
+              </li>
+            </ul>
+            <div class="j-card-foot">
+              <div class="j-totals">
+                <span>Total units</span>
+                <span class="mono">2,900</span>
+              </div>
+              <a class="j-submit" href="contact.html">Submit Request <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCENE 2: COMPLIANCE -->
+        <div class="j-scene" data-scene="2">
+          <div class="j-card">
+            <header class="j-card-head">
+              <span class="j-card-eyebrow">Compliance & Quality</span>
+              <span class="j-card-id mono">PR · RX-24109</span>
+            </header>
+            <ul class="j-check-list">
+              <li class="j-check-row" data-i="1">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">CDSCO Licence Active</span>
+                <span class="j-check-meta mono">VERIFIED</span>
+              </li>
+              <li class="j-check-row" data-i="2">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Batch & Lot Traceability</span>
+                <span class="j-check-meta mono">LOT 24-DX</span>
+              </li>
+              <li class="j-check-row" data-i="3">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Cold-Chain Confirmed</span>
+                <span class="j-check-meta mono">2–8°C</span>
+              </li>
+              <li class="j-check-row" data-i="4">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Quality Assurance Verified</span>
+                <span class="j-check-meta mono">PASS</span>
+              </li>
+              <li class="j-check-row" data-i="5">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Inventory Check Passed</span>
+                <span class="j-check-meta mono">IN-STOCK</span>
+              </li>
+              <li class="j-check-row" data-i="6">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Dispatch Approved</span>
+                <span class="j-check-meta mono">APPROVED</span>
+              </li>
+            </ul>
+            <div class="j-stamp">
+              <span class="j-stamp-dot"></span>
+              <span>Compliance Approved · ISO 13485</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCENE 3: DISPATCH -->
+        <div class="j-scene" data-scene="3">
+          <div class="j-card">
+            <header class="j-card-head">
+              <span class="j-card-eyebrow">Pan-India Dispatch</span>
+              <span class="j-card-id mono">28 STATES · 700+ ROUTES</span>
+            </header>
+            <ul class="j-check-list">
+              <li class="j-check-row" data-i="1">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L10 6 M7 3 L10 6 L7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Delhi NCR <span class="j-check-sub">· Origin Hub</span></span>
+                <span class="j-check-meta mono">DISPATCHED</span>
+              </li>
+              <li class="j-check-row" data-i="2">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L10 6 M7 3 L10 6 L7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Mumbai <span class="j-check-sub">· West Zone</span></span>
+                <span class="j-check-meta mono">24h ETA</span>
+              </li>
+              <li class="j-check-row" data-i="3">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L10 6 M7 3 L10 6 L7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Kolkata <span class="j-check-sub">· East Zone</span></span>
+                <span class="j-check-meta mono">36h ETA</span>
+              </li>
+              <li class="j-check-row" data-i="4">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L10 6 M7 3 L10 6 L7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Bengaluru <span class="j-check-sub">· South Zone</span></span>
+                <span class="j-check-meta mono">28h ETA</span>
+              </li>
+              <li class="j-check-row" data-i="5">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L10 6 M7 3 L10 6 L7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Hyderabad <span class="j-check-sub">· Central Zone</span></span>
+                <span class="j-check-meta mono">24h ETA</span>
+              </li>
+              <li class="j-check-row" data-i="6">
+                <span class="j-check"><svg viewBox="0 0 12 12"><path d="M2 6 L10 6 M7 3 L10 6 L7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="j-check-name">Tier-3 Districts <span class="j-check-sub">· Last Mile</span></span>
+                <span class="j-check-meta mono">48–72h</span>
+              </li>
+            </ul>
+            <div class="j-stamp">
+              <span class="j-stamp-dot"></span>
+              <span>Cold-Chain Routed · Pan-India Network</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- SCENE 4: DELIVERY -->
+        <div class="j-scene" data-scene="4">
+          <div class="j-card">
+            <header class="j-card-head">
+              <span class="j-card-eyebrow">Marketed by Raina · Delivered to Your Door</span>
+              <span class="j-card-id mono">500+ ACTIVE ACCOUNTS</span>
+            </header>
+            <div class="j-dest-grid">
+              <div class="j-dest-card" data-i="1">
+                <svg class="j-dest-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 22 L4 9 L12 4 L20 9 L20 22 Z"/><path d="M9 16 H15 M12 13 V19"/></svg>
+                <div class="j-dest-name">Hospitals</div>
+                <div class="j-dest-count mono">320+</div>
+                <p class="j-dest-desc">Reliable diagnostic supply for institutional healthcare networks.</p>
+                <span class="j-dest-tick"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              </div>
+              <div class="j-dest-card" data-i="2">
+                <svg class="j-dest-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 3 V9 L4 19 C3 21 4 22 6 22 H18 C20 22 21 21 20 19 L15 9 V3"/><path d="M8 3 H16 M7 15 H17"/></svg>
+                <div class="j-dest-name">Diagnostic Labs</div>
+                <div class="j-dest-count mono">180+</div>
+                <p class="j-dest-desc">Fast procurement support for daily testing operations.</p>
+                <span class="j-dest-tick"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              </div>
+              <div class="j-dest-card" data-i="3">
+                <svg class="j-dest-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="6" width="16" height="14" rx="1"/><path d="M8 6 V4 H16 V6 M9 13 H15 M12 10 V16"/></svg>
+                <div class="j-dest-name">Clinics</div>
+                <div class="j-dest-count mono">240+</div>
+                <p class="j-dest-desc">Consistent access to essential rapid diagnostics.</p>
+                <span class="j-dest-tick"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              </div>
+              <div class="j-dest-card" data-i="4">
+                <svg class="j-dest-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 8 L12 4 L21 8 L21 18 L12 22 L3 18 Z"/><path d="M3 8 L12 12 L21 8 M12 12 V22"/></svg>
+                <div class="j-dest-name">Distributors</div>
+                <div class="j-dest-count mono">80+</div>
+                <p class="j-dest-desc">Regional medical supply partners enabling wider market reach.</p>
+                <span class="j-dest-tick"><svg viewBox="0 0 12 12"><path d="M2 6 L5 9 L10 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="j-caption">
+        <span class="j-cap-num">01</span>
+        <div class="j-cap-text">
+          <h4 class="j-cap-title">Order Placement</h4>
+          <p class="j-cap-desc">Verified distributors place compliant procurement requests through a unified ordering channel.</p>
+        </div>
+      </div>
+
+      <div class="j-trust">
+        <span class="j-trust-pill"><span class="j-trust-dot"></span>CDSCO Licensed</span>
+        <span class="j-trust-pill"><span class="j-trust-dot"></span>ISO 13485</span>
+        <span class="j-trust-pill"><span class="j-trust-dot"></span>28 States</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     STATS BAR
+     ========================================================= -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat reveal">
+        <div class="v"><span data-count="5" data-suffix="+" data-dur="1400">0</span></div>
+        <div class="l">Years Operating</div>
+      </div>
+      <div class="stat reveal delay-1">
+        <div class="v"><span data-count="28" data-suffix="" data-dur="1600">0</span></div>
+        <div class="l">States Served</div>
+      </div>
+      <div class="stat reveal delay-2">
+        <div class="v"><span data-count="500" data-suffix="+" data-dur="1800">0</span></div>
+        <div class="l">Active Accounts</div>
+      </div>
+      <div class="stat reveal delay-3">
+        <div class="v"><span data-count="10" data-suffix="" data-dur="1400">0</span></div>
+        <div class="l">Diagnostic Categories</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     USPs
+     ========================================================= -->
+<section class="section-pad">
+  <div class="container">
+    <div class="sec-head">
+      <div class="reveal">
+        <span class="eyebrow">Why Raina</span>
+        <h2>Built for the people who <em>cannot afford to be wrong.</em></h2>
+      </div>
+      <p class="reveal delay-1">
+        We don't compete on price floors. We compete on what arrives in your
+        receiving bay — sealed, licensed, traceable, and on time. Every shipment
+        is documented. Every batch is verifiable. Every promise is honoured.
+      </p>
+    </div>
+
+    <div class="usp-grid">
+      <div class="usp reveal">
+        <span class="usp-num">01</span>
+        <div class="usp-ico">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M12 2 L20 6 V12 C20 17 16 21 12 22 C8 21 4 17 4 12 V6 Z"/>
+            <path d="M9 12 L11 14 L15 10"/>
+          </svg>
+        </div>
+        <h3>Detects pregnancy 1 day early</h3>
+        <p>Our HCG kit detects pregnancy as early as 1 day after a missed period — earlier than most mass-market brands including Prega News.</p>
+      </div>
+      <div class="usp reveal delay-1">
+        <span class="usp-num">02</span>
+        <div class="usp-ico">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12 H21 M12 3 C15 6 16 9 16 12 C16 15 15 18 12 21 C9 18 8 15 8 12 C8 9 9 6 12 3 Z"/>
+          </svg>
+        </div>
+        <h3>CDSCO-compliant products</h3>
+        <p>Every SKU we market carries an active CDSCO licence — marketed and distributed by Raina Lifesciences. No grey-channel inventory, no parallel imports, no exceptions.</p>
+      </div>
+      <div class="usp reveal delay-2">
+        <span class="usp-num">03</span>
+        <div class="usp-ico">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <rect x="3" y="6" width="18" height="14" rx="1"/>
+            <path d="M3 10 H21 M7 14 H10 M13 14 H17 M7 17 H17"/>
+          </svg>
+        </div>
+        <h3>Clinical-grade accuracy</h3>
+        <p>>99% sensitivity validated against gold-standard assays at NABL-accredited labs — selected for clinical-grade dependability.</p>
+      </div>
+      <div class="usp reveal">
+        <span class="usp-num">04</span>
+        <div class="usp-ico">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M12 3 V12 L18 15"/>
+            <circle cx="12" cy="12" r="9"/>
+          </svg>
+        </div>
+        <h3>48-hour metro dispatch</h3>
+        <p>Standing buffer stock for fast-movers. Confirmed dispatch within two business days to all metro destinations.</p>
+      </div>
+      <div class="usp reveal delay-1">
+        <span class="usp-num">05</span>
+        <div class="usp-ico">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M3 12 H7 L9 6 L13 18 L15 10 L17 12 H21"/>
+          </svg>
+        </div>
+        <h3>Competitive pricing, premium quality</h3>
+        <p>Professional healthcare-grade quality at pricing that works for bulk institutional and distributor buyers.</p>
+      </div>
+      <div class="usp reveal delay-2">
+        <span class="usp-num">06</span>
+        <div class="usp-ico">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M4 8 H20 V20 H4 Z M8 8 V4 H16 V8"/>
+            <path d="M9 14 L11 16 L15 12"/>
+          </svg>
+        </div>
+        <h3>Strong B2B and distributor support</h3>
+        <p>Named account managers, rate contracts, GeM-compatible documentation, GST-clean invoices on every order.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     PAN-INDIA DELIVERY NETWORK
+     ========================================================= -->
+<section class="section-pad pan-india bg-surface">
+  <div class="container">
+    <div class="india-layout">
+
+      <div class="india-text reveal">
+        <span class="eyebrow">Pan-India Network</span>
+        <h2 class="display">Diagnostic delivery <em>across India.</em></h2>
+        <p class="india-lede">Fast, trusted, compliant marketing and distribution across hospitals, diagnostic labs, clinics, retailers, and distributors. From our Noida base, our cold-chain network reaches every state and union territory.</p>
+
+        <div class="india-metrics">
+          <div class="metric-card">
+            <span class="metric-num">28</span>
+            <span class="metric-lbl">States Covered</span>
+            <span class="metric-sub">+ 7 union territories</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-num">700+</span>
+            <span class="metric-lbl">Delivery Routes</span>
+            <span class="metric-sub">Audited cold-chain partners</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-num">24h</span>
+            <span class="metric-lbl">Metro Dispatch</span>
+            <span class="metric-sub">8 metros · same-day cut-off</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-num">48h</span>
+            <span class="metric-lbl">District Reach</span>
+            <span class="metric-sub">700+ tier-3 destinations</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="india-map-wrap reveal delay-1">
+        <div class="india-map-stage">
+          <img src="assets/india-map.png" alt="Map of India — Raina Lifesciences delivery network" class="india-map-img">
+          <div class="india-overlay">
+            <svg class="india-flights" viewBox="0 0 100 100" preserveAspectRatio="none">
+              <defs>
+                <!-- Plane silhouette, rotated to point along the path direction (animateMotion rotate="auto") -->
+                <symbol id="plane" viewBox="-12 -12 24 24">
+                  <path d="M 10 0 L 3 1.2 L 1 10 L -1 10 L -0.5 1.2 L -7 1 L -8.5 4 L -9.6 4 L -8.7 0 L -9.6 -4 L -8.5 -4 L -7 -1 L -0.5 -1.2 L -1 -10 L 1 -10 L 3 -1.2 Z"
+                        fill="#1e5cf0"/>
+                </symbol>
+
+                <!-- Curved flight paths from Delhi (38, 23) to each destination -->
+                <path id="fl-mumbai"    d="M 38 23 Q 18.92 32.16, 24 53"/>
+                <path id="fl-bengaluru" d="M 38 23 Q 22.86 44.73, 36 75"/>
+                <path id="fl-chennai"   d="M 38 23 Q 34.22 50.54, 46 79"/>
+                <path id="fl-hyderabad" d="M 38 23 Q 33.18 40.14, 40 64"/>
+                <path id="fl-kolkata"   d="M 38 23 Q 58.22 25.98, 68 47"/>
+                <path id="fl-guwahati"  d="M 38 23 Q 61.41 16.1, 80 33"/>
+                <path id="fl-ahmedabad" d="M 38 23 Q 25.05 27.75, 22 44"/>
+              </defs>
+
+              <!-- Visible dashed route lines (faint trails behind the planes) -->
+              <use href="#fl-mumbai"    class="flight-route" data-i="1"/>
+              <use href="#fl-bengaluru" class="flight-route" data-i="2"/>
+              <use href="#fl-chennai"   class="flight-route" data-i="3"/>
+              <use href="#fl-hyderabad" class="flight-route" data-i="4"/>
+              <use href="#fl-kolkata"   class="flight-route" data-i="5"/>
+              <use href="#fl-guwahati"  class="flight-route" data-i="6"/>
+              <use href="#fl-ahmedabad" class="flight-route" data-i="7"/>
+
+              <!-- Origin marker at Delhi -->
+              <g class="flight-origin">
+                <circle cx="38" cy="23" r="3.4" fill="#1e5cf0" opacity="0.10"/>
+                <circle cx="38" cy="23" r="1.7" fill="#1e5cf0" opacity="0.30"/>
+                <circle cx="38" cy="23" r="0.9" fill="#1e5cf0"/>
+              </g>
+
+              <!-- Destination markers (small subtle dots, not pulsing balloons) -->
+              <g class="flight-destinations">
+                <circle cx="24" cy="53" r="0.6" fill="#1e5cf0"/>
+                <circle cx="36" cy="75" r="0.6" fill="#1e5cf0"/>
+                <circle cx="46" cy="79" r="0.6" fill="#1e5cf0"/>
+                <circle cx="40" cy="64" r="0.6" fill="#1e5cf0"/>
+                <circle cx="68" cy="47" r="0.6" fill="#1e5cf0"/>
+                <circle cx="80" cy="33" r="0.6" fill="#1e5cf0"/>
+                <circle cx="22" cy="44" r="0.6" fill="#1e5cf0"/>
+              </g>
+
+              <!-- Planes traveling along each route from Delhi outward -->
+              <g class="flight-planes">
+                <use href="#plane" class="plane" width="3.2" height="3.2" x="-1.6" y="-1.6">
+                  <animateMotion dur="3.4s" begin="0.0s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#fl-mumbai"/>
+                  </animateMotion>
+                </use>
+                <use href="#plane" class="plane" width="3.2" height="3.2" x="-1.6" y="-1.6">
+                  <animateMotion dur="3.6s" begin="0.4s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#fl-bengaluru"/>
+                  </animateMotion>
+                </use>
+                <use href="#plane" class="plane" width="3.2" height="3.2" x="-1.6" y="-1.6">
+                  <animateMotion dur="3.6s" begin="0.8s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#fl-chennai"/>
+                  </animateMotion>
+                </use>
+                <use href="#plane" class="plane" width="3.2" height="3.2" x="-1.6" y="-1.6">
+                  <animateMotion dur="3.2s" begin="1.2s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#fl-hyderabad"/>
+                  </animateMotion>
+                </use>
+                <use href="#plane" class="plane" width="3.2" height="3.2" x="-1.6" y="-1.6">
+                  <animateMotion dur="3.4s" begin="1.6s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#fl-kolkata"/>
+                  </animateMotion>
+                </use>
+                <use href="#plane" class="plane" width="3.2" height="3.2" x="-1.6" y="-1.6">
+                  <animateMotion dur="3.6s" begin="2.0s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#fl-guwahati"/>
+                  </animateMotion>
+                </use>
+                <use href="#plane" class="plane" width="3.2" height="3.2" x="-1.6" y="-1.6">
+                  <animateMotion dur="3.0s" begin="2.4s" repeatCount="indefinite" rotate="auto">
+                    <mpath href="#fl-ahmedabad"/>
+                  </animateMotion>
+                </use>
+              </g>
+            </svg>
+
+            <!-- City name labels (positioned over the map) -->
+            <span class="india-label" style="left: 38%; top: 17%;">Delhi NCR</span>
+            <span class="india-label" style="left: 24%; top: 57%;">Mumbai</span>
+            <span class="india-label" style="left: 36%; top: 79%;">Bengaluru</span>
+            <span class="india-label" style="left: 46%; top: 83%;">Chennai</span>
+            <span class="india-label" style="left: 40%; top: 68%;">Hyderabad</span>
+            <span class="india-label" style="left: 68%; top: 51%;">Kolkata</span>
+            <span class="india-label" style="left: 80%; top: 37%;">Guwahati</span>
+            <span class="india-label" style="left: 22%; top: 48%;">Ahmedabad</span>
+          </div>
+          <div class="india-stage-corners">
+            <span class="india-cor tl"></span>
+            <span class="india-cor tr"></span>
+            <span class="india-cor bl"></span>
+            <span class="india-cor br"></span>
+          </div>
+        </div>
+        <div class="india-origin-strip">
+          <span class="india-dot"></span>
+          <span class="mono">ORIGIN · NOIDA, UP</span>
+          <span class="india-divider"></span>
+          <span class="mono">SHIP-TO · 28 STATES</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     PRODUCT HIGHLIGHTS
+     ========================================================= -->
+<section class="section-pad bg-surface">
+  <div class="container">
+    <div class="sec-head">
+      <div class="reveal">
+        <span class="eyebrow">Product Range</span>
+        <h2>Ten test kits. <em>One standard.</em></h2>
+      </div>
+      <p class="reveal delay-1">
+        A curated rapid diagnostic catalogue covering reproductive health,
+        infectious disease, and tropical fevers. Each kit is CDSCO-licensed,
+        ready-to-read in 15 minutes, and stocked in our Noida facility.
+      </p>
+    </div>
+
+    <div class="prod-grid" id="prod-grid"></div>
+
+    <div style="display:flex; justify-content:center; margin-top:60px;">
+      <a class="btn btn-ghost" href="products.html">Browse Full Catalogue <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     WHY CHOOSE US
+     ========================================================= -->
+<section class="why section-pad">
+  <div class="container">
+    <div class="sec-head">
+      <div class="reveal">
+        <span class="eyebrow">Operating Principles</span>
+        <h2>Four reasons procurement teams <em>stay with us.</em></h2>
+      </div>
+      <p class="reveal delay-1">
+        We earn the second order. Long-term distribution relationships
+        are built on consistency — of stock, of paperwork, of follow-through.
+      </p>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <div class="why-num">01</div>
+        <div>
+          <span class="eyebrow">Regulatory</span>
+          <h3>Compliance is non-negotiable.</h3>
+          <p>Every SKU we market and distribute holds an active CDSCO licence. We refuse to ship anything we cannot produce paperwork for — even when buyers ask. This is the principle the business is built on.</p>
+        </div>
+      </div>
+      <div class="why-item reveal delay-1">
+        <div class="why-num">02</div>
+        <div>
+          <span class="eyebrow">Logistics</span>
+          <h3>Cold-chain integrity, end to end.</h3>
+          <p>Temperature-monitored transit, validated insulated packaging, and last-mile partners audited annually. The kit that arrives at your dock is the kit that left our facility.</p>
+        </div>
+      </div>
+      <div class="why-item reveal delay-2">
+        <div class="why-num">03</div>
+        <div>
+          <span class="eyebrow">Accountability</span>
+          <h3>Named account managers.</h3>
+          <p>You don't call a ticketing system. You call a person who knows your buffer levels, your seasonal demand curves, and your dispatch preferences. Senior coverage by default.</p>
+        </div>
+      </div>
+      <div class="why-item reveal delay-3">
+        <div class="why-num">04</div>
+        <div>
+          <span class="eyebrow">Continuity</span>
+          <h3>Stock-out protection.</h3>
+          <p>Forecasted demand for every active account, with a standing 30-day buffer on fast-movers. We absorb supplier volatility so your testing schedule doesn't.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CTA BANNER
+     ========================================================= -->
+<section class="cta-banner">
+  <div class="container cta-inner">
+    <div class="reveal">
+      <span class="eyebrow">Precision. Trusted. Pan-India.</span>
+      <h2>Let's talk about your <em>diagnostic supply.</em></h2>
+    </div>
+    <div class="cta-side reveal delay-1">
+      <p>Whether you're standardising a 200-bed hospital, scaling a lab chain, or stocking a district distribution network — we'll send a tailored quote within one business day.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a class="btn btn-primary" href="contact.html">Request a Quote <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="tel:+919845565277">+91 984 556 5277</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:24px; display:inline-flex;" aria-label="Raina Lifesciences">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/raina-mark.png" alt="">
+          </span>
+          <span class="brand-name">
+            <strong>Raina</strong>
+            <small>Lifesciences</small>
+          </span>
+        </a>
+        <p class="footer-tag">Precision.<br>Trusted.<br><em>Pan-India.</em></p>
+        <p class="footer-blurb">CDSCO-compliant rapid diagnostic test kits — marketed and distributed with discipline across India.</p>
+      </div>
+      <div>
+        <h5>Site</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Categories</h5>
+        <ul>
+          <li><a href="products.html">Reproductive Health</a></li>
+          <li><a href="products.html">Infectious Disease</a></li>
+          <li><a href="products.html">Tropical Fevers</a></li>
+          <li><a href="products.html">Hepatitis Panel</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:info@rainalifesciences.com">info@rainalifesciences.com</a></li>
+          <li><a href="tel:+919845565277">+91 984 556 5277</a></li>
+          <li style="color:var(--ink-mute);">Shop 17, LGF, Roshan Complex<br>Sector 66, Noida UP-201301</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disclaimer">All products are marketed and distributed under applicable regulatory guidelines. Information on this website is for trade and professional reference only — not medical advice. Products are intended for qualified healthcare professionals and licensed distributors. Raina Lifesciences is not liable for misuse or self-diagnosis.</p>
+      <div class="footer-bottom-row">
+        <div>© 2026 Raina Lifesciences. All rights reserved.</div>
+        <div>CDSCO · ISO 13485 · GST 09AZQPR2761J2ZL</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- =========================================================
+     PRODUCTS DATA (shared)
+     ========================================================= -->
+<script id="products-data" type="application/json">
+[
+  {"name":"Pregnancy Kit (HCG)",      "cat":"reproductive","catLabel":"Reproductive","sku":"RX-101","desc":"Rapid and accurate pregnancy detection kit designed for convenient home and professional diagnostic use."},
+  {"name":"HIV Rapid Test",           "cat":"infectious",  "catLabel":"Infectious",  "sku":"RX-102","desc":"Reliable rapid screening test designed for preliminary HIV detection with fast and easy interpretation."},
+  {"name":"Typhoid Rapid Test",       "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-103","desc":"Diagnostic screening kit for quick identification of typhoid infection for clinical and healthcare applications."},
+  {"name":"Dengue IgM / IgG Test",    "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-104","desc":"Rapid diagnostic kit for detection of Dengue antibodies, supporting early screening and monitoring."},
+  {"name":"Chikungunya IgM / IgG",    "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-105","desc":"Fast and reliable antibody detection kit for Chikungunya infection screening."},
+  {"name":"Leptospirosis Test",       "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-106","desc":"Rapid healthcare screening solution designed for detection of leptospirosis infection markers."},
+  {"name":"Scrub Typhus Test",        "cat":"tropical",    "catLabel":"Tropical",    "sku":"RX-107","desc":"Diagnostic rapid test kit for screening and identification of scrub typhus infections."},
+  {"name":"H. Pylori Test",           "cat":"infectious",  "catLabel":"Infectious",  "sku":"RX-108","desc":"Rapid detection kit designed to support screening for Helicobacter pylori infection."},
+  {"name":"HAV IgM / IgG Test",       "cat":"hepatitis",   "catLabel":"Hepatitis",   "sku":"RX-109","desc":"Diagnostic screening kit for Hepatitis A Virus antibody detection."},
+  {"name":"HEV IgM / IgG Test",       "cat":"hepatitis",   "catLabel":"Hepatitis",   "sku":"RX-110","desc":"Rapid diagnostic solution for Hepatitis E Virus antibody screening and detection."}
+]
+</script>
+
+<script src="assets/products.js"></script>
+<script src="assets/journey.js"></script>
+<script src="assets/intro.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
